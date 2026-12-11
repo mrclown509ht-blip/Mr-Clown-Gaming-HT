@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "store": {
+    "name": "TOP UP GAMING",
+    "domain": "www.mrclowntopup.xyz",
+    "currencies": [
+      "HTG",
+      "USD"
+    ],
+    "defaultCurrency": "HTG"
+  },
+  "paymentMethods": [
+    {
+      "id": "natcash",
+      "label": "NatCash",
+      "enabled": false,
+      "requiresProviderSetup": true
+    },
+    {
+      "id": "card",
+      "label": "Carte bancaire",
+      "enabled": false,
+      "requiresProviderSetup": true
+    }
+  ],
+  "games": [
+    {
+      "id": "free-fire",
+      "name": "Free Fire",
+      "playerFields": [
+        {
+          "id": "playerId",
+          "label": "Player ID",
+          "required": true
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "pubg-mobile",
+      "name": "PUBG Mobile",
+      "playerFields": [
+        {
+          "id": "playerId",
+          "label": "Player ID",
+          "required": true
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "mobile-legends",
+      "name": "Mobile Legends",
+      "playerFields": [
+        {
+          "id": "userId",
+          "label": "User ID",
+          "required": true
+        },
+        {
+          "id": "zoneId",
+          "label": "Zone ID",
+          "required": true
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "call-of-duty-mobile",
+      "name": "Call of Duty Mobile",
+      "playerFields": [
+        {
+          "id": "playerId",
+          "label": "Player ID",
+          "required": true
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "fc-mobile",
+      "name": "FC Mobile",
+      "playerFields": [
+        {
+          "id": "playerId",
+          "label": "Player ID",
+          "required": true
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "roblox",
+      "name": "Roblox",
+      "playerFields": [
+        {
+          "id": "username",
+          "label": "Nom d'utilisateur Roblox",
+          "required": true
+        }
+      ],
+      "offers": []
+    }
+  ],
+  "offerShape": {
+    "id": "unique-offer-id",
+    "name": "Nom du pack",
+    "prices": {
+      "HTG": null,
+      "USD": null
+    },
+    "active": false,
+    "note": "Renseigner les deux prix avant activation."
+  }
+}
