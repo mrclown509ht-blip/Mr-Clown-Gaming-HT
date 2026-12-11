@@ -15,3 +15,10 @@ NatCash et carte bancaire sont déclarés mais désactivés par défaut. Ne pas 
 
 ## Prochaine intégration
 Relier ce catalogue à la base de données et à l'interface d'administration existantes après audit de leurs schémas et règles d'accès. Les prix doivent être modifiables uniquement par un administrateur authentifié côté serveur. Le navigateur ne doit jamais être la source de vérité pour le prix facturé.
+
+
+## Administrateur initial
+- Adresse e-mail administrateur souhaitée : `mrclown509ht@gmail.com`.
+- Cette adresse est une configuration cible uniquement ; aucun compte n'a été créé et aucun droit admin n'est accordé par ce fichier.
+- À l'intégration Firebase Authentication, créer/inviter ce compte via le flux sécurisé Firebase, puis attribuer le rôle admin côté serveur (custom claims) avec un script/opération d'administration protégée. Ne jamais faire confiance à un champ `isAdmin` envoyé par le navigateur.
+- Aucun mot de passe, PIN, clé privée ou secret Firebase ne doit être commité dans GitHub.
